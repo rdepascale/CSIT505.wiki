@@ -12,7 +12,7 @@ Preprocess, tokenize, etc. and then run character analysis. Who is the most talk
 
 ***
 **Documentation**
-* Datasets
-* Project Goal
-* Main Functions
-* Instructions
+* [Datasets](https://github.com/rdepascale/CSIT505/wiki/Datasets)
+* [Project Goal]()
+* [Main Functions]()
+* [Instructions]()
