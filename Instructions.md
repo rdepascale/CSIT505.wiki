@@ -22,3 +22,34 @@
 * Line 406 creates the blank lists to send data to for our graphs and Line 414 populates the lists by appending through the first 7 entries (the Top 7).
 * Line 421 creates the last `"OTHERS"` entry into the lists above which is the combination of everyone _NOT_ in the Top 7.
 * At this point a call to `create_graphs()` will generate pie charts, bar graphs, & double bar graphs for all values associated with line, word, positive word, and negative word counts calculated to date as indicated in [Project Goal](https://github.com/rdepascale/CSIT505/wiki/Project-Goal)
+
+**nGrams Section**
+* Line 435 begins by creating empty lists `list_grams` and `sub_grams` that are fed to the function `name_grams` to populate `list_grams` with [name1, all dialog, name2, all dialog, etc.] and `sub_grams` with sublists [[name1, all dialog], [name1, all dialog], etc.].
+* Line 440 takes the above created lists and turns them into tri-grams by creating the empty lists `list_dict_grams` and `list_dict_grams_sorted` then passing them to the `dict_grams` function to create `list_dict_grams` as a list with sublists [character name, dictionary {key [trigram]: value[count]} and `list_dict_grams_sorted` as a list with sublists [character name, dictionary {key [trigram]: value[count]} where only keys with values greater than 1 are in the dictionary.
+* Line 445 begins creating `freq_list` which creates a list with sublist [[NAME1, [word1, count], [word2, count], etc.], [NAME2, ...], ...] for creating a wordcloud of the words that appear most frequently in the generated tri-grams by passing `sub_grams` to the function `frequency`.
+
+**WordCloud Section**
+* Lines 455 through 508 generate the four WordCloud types for the _Top 7_ Characters in the given `film` dataset.  The lines from 460 to 509 are commented out because we do NOT need to generate all these word clouds every time and the hardcode is in there to verify things are working correctly.  As indicated in [Main Functions](https://github.com/rdepascale/CSIT505/wiki/Main-Functions) the ability make a WordCloud is defined as such:
+  * `make_wordcloud( words, name, title, color = None )`
+    * Here we can see the `words` being sent in are (where `n` stands for the index value of the character in question):
+      * `list_dict_grams_sorted[n][1]` is the trigrams dataset, `freq_list[n][1]` is the frequent words dataset, `hero_pos_words[n][1:]` is the positive word count dataset, and `hero_neg_words[n][1:]` is the negative word cound dataset to pull from for the wordcloud generation.
+      * `graph_name_values[0]` is the list to pull from for the character name
+      * `"Trigrams"`, `"Frequent Words"`, `"Positive Words"`, `"Negative Words"` are the titles of the various wordcloud files.
+      * `graph_colors[n]` is the graph color defined in the **Graphing Section** on Line 400 to specify a background color.
+    * Within the function the WordClouds are created as large size and DPI so that when there is a "cluster" of data the text is still legible.
+
+**TF-IDF Section**
+* Lines 512 through 517 indicate commented out sample code to generate a TF-IDF table for one character as indicated in [Main Functions](https://github.com/rdepascale/CSIT505/wiki/Main-Functions) is defined as such:
+  * `two_tfidf( gram, lines, n, m, csv)`
+    * `gram` is being sent `sub_grams` since that contains all of the dialog for the _Top 7_ characters.
+    * `lines` is being sent `list_lines` since that contains all of the dialog for entire movie.
+    * `n` is being sent `4` since we want to look at the data for the character in index 4 in `sub_grams`.
+    * `m` is being sent `10` since we want to look at the top 10 words.
+    * `csv` is being sent `True` since we want to generate a CSV file to be able to look at later in a spreadsheet program (Excel, Numbers, Google, etc.)
+      * The file will be saved in the current working directory as `film+"_"+str(gram[n][0])+"_tfidf.csv"` or with the given arguments above (and `film` arbitrarily as `SW_EpisodeV`) `SW_EpisodeV_LANDO_tfidf.csv`.
+  * `hero_tfidf( gram, lines, m, csv)`
+    * `gram` is being sent `sub_grams` since that contains all of the dialog for the _Top 7_ characters.
+    * `lines` is being sent `list_lines` since that contains all of the dialog for entire movie.
+    * `m` is being sent `10` since we want to look at the top 10 words.
+    * `csv` is being sent `True` since we want to generate a CSV file to be able to look at later in a spreadsheet program (Excel, Numbers, Google, etc.)
+      * The file will be saved in the current working directory as `film+"_hero_tfidf.csv"` or with the given arguments above (and `film` arbitrarily as `SW_EpisodeV`) `SW_EpisodeV_hero_tfidf.csv`.
