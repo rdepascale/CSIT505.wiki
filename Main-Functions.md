@@ -1,3 +1,6 @@
+* `prepare_script( film )`
+This function sends the `film` string indicating what dataset to use into the function to begin reading the file and writing it to a list for manipulation that is split at space, the text is lowercase, and punctuation is removed via [`translate()`](https://stackoverflow.com/questions/34293875/how-to-remove-punctuation-marks-from-a-string-in-python-3-x-using-translate).  The first element is not dialog so it is deleted, the first element in each sublist is a number indicating line number in the script so it is deleted leaving the list as speaker name and dialog in each sublist.  The speaker name is capitalized to help differentiate between when someone is speaking (_HAN_) versus someone is referred to (_han_).  The list `lines` is then sorted alphabetically (by speaker) and returned to the main body of the program.
+
 * `read_words( word_str )`
 This function imports words from a dataset to create a list split at ',' with all text made lowercase. `word_str` should be either `pos_word_str` or `neg_word_str` and the returned value `words` is used to populate the `pos_words` and `neg_words` lists.
 
