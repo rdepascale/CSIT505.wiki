@@ -22,8 +22,8 @@ This function takes a list `tally` (supplied by `list_tally` created above) of [
 * `name_grams( lists, subs )`
 This function takes the names of focus characters (through `graph_name_values` of _Top 7_) and creates a `lists` with [name1, all dialog, name2, all dialog, etc.].  This is then made into `subs` where we have a list with sublists [[name1, all dialog], [name1, all dialog], etc.].  The function returns both `lists` and `subs` at the end to update the values of `list_grams` and `sub_grams`.
 
-* `dict_grams( list_dict_grams, list_dict_grams_sorted )`
-This function takes a blank list as input and populates it with a sublist of ['NAME', {dict of trigrams}] then has a sorted output where dictionaries have keys with values of 1 removed.  The function returns bot `list_dict_grams` and `list_dict_grams_sorted` at the end to update the values.
+* `dict_grams( grams, grams_sorted )`
+This function takes a blank list as input and populates it with a sublist of ['NAME', {dict of trigrams}] then has a sorted output where dictionaries have keys with values of 1 removed.  The function returns both `grams` and `grams_sorted` at the end to update the values of `list_dict_grams` and `list_dict_grams_sorted`.
 
 * `frequency( words )`
 This function creates a list of frequencies for each word a character speaks through sending in `sub_grams` for `words`, transforming to a dictionary to create a key:value histogram then converting back to a list to be retuned through `a` to update `sub_grams`.
