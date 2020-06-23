@@ -19,8 +19,8 @@ This function is used to create a count of word from `word_list` by iterating th
 * `tally_amend( tally, words, n )`
 This function takes a list `tally` (supplied by `list_tally` created above) of [character, line#, word# ], amends it to have count of `word` (supplied by `pos_words` or `neg_words` created above) in substring, `n` is the index in sublist to update count, specified in code.  The function returns `tally` at the end to update `list_tally` sent into it.
 
-* `name_grams( list_grams, sub_grams )`
-This function takes the names of focus characters (through `graph_name_values` of _Top 7_) and creates a `list_grams` with [name1, all dialog, name2, all dialog, etc.].  This is then made into `sub_grams` where we have a list with sublists [[name1, all dialog], [name1, all dialog], etc.].  The function returns both `list_grams` and `sub_grams` at the end to update the values.
+* `name_grams( lists, subs )`
+This function takes the names of focus characters (through `graph_name_values` of _Top 7_) and creates a `lists` with [name1, all dialog, name2, all dialog, etc.].  This is then made into `subs` where we have a list with sublists [[name1, all dialog], [name1, all dialog], etc.].  The function returns both `lists` and `subs` at the end to update the values of `list_grams` and `sub_grams`.
 
 * `dict_grams( list_dict_grams, list_dict_grams_sorted )`
 This function takes a blank list as input and populates it with a sublist of ['NAME', {dict of trigrams}] then has a sorted output where dictionaries have keys with values of 1 removed.  The function returns bot `list_dict_grams` and `list_dict_grams_sorted` at the end to update the values.
