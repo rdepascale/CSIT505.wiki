@@ -40,6 +40,9 @@ This function is sent a list with word and count that is changed to a dictionary
   * WordCloud creation was sourced from [Rustyonrampage](https://rustyonrampage.github.io/text-mining/2019/07/21/creating-wordcloud-using-python.html), [DataCamp](https://www.datacamp.com/community/tutorials/wordcloud-python), and [Amueller](https://amueller.github.io/word_cloud/).
   * Dictionary generation was consulted from [Stack Overflow](https://stackoverflow.com/a/51895005)
 
+* `def graph_values( name, line, word, pos, neg )`
+This function is sent five empty lists from the main body to be populated with data from the `line_values` and `word_values` produced from the `list_tally` data.  The five inputs are sent back to `graph_name_values`, `graph_line_values`, `graph_word_values`, `graph_pos_values`, and `graph_neg_values` respectively. 
+
 * `double_bar( legend1, data1, legend2, data2, xlabel, ylabel, title, n )`
 This function creates a doublebar graph where `legend1` is the title for the information stored in list `data1` and `legend2` is the title stored in list `data2`, the `xlabel`, `ylabel`, and `title` are string values, and `n` is used to specify the _Top 7_ or _Top 8_ set of data for graphing.
   * [Scriptverse](https://scriptverse.academy/tutorials/python-matplotlib-bar-chart.html) and [Matplotlib](https://matplotlib.org/3.1.3/gallery/lines_bars_and_markers/barchart.html#sphx-glr-gallery-lines-bars-and-markers-barchart-py) were consulted for creation of this format.
