@@ -37,15 +37,20 @@ This function is sent a list with word and count that is changed to a dictionary
   * `title` is the title of the specific WordCloud
   * The WordCloud is saved in the format `film+"_WordCloud_"+name+"_"+title+".png`
     * _ex: SW_Original_Trilogy_WordCloud_BEN_Frequent Words.png_
+  * WordCloud creation was sourced from [Rustyonrampage](https://rustyonrampage.github.io/text-mining/2019/07/21/creating-wordcloud-using-python.html), [DataCamp](https://www.datacamp.com/community/tutorials/wordcloud-python), and [Amueller](https://amueller.github.io/word_cloud/).
+  * Dictionary generation was consulted from [Stack Overflow](https://stackoverflow.com/a/51895005)
 
 * `double_bar( legend1, data1, legend2, data2, xlabel, ylabel, title, n )`
 This function creates a doublebar graph where `legend1` is the title for the information stored in list `data1` and `legend2` is the title stored in list `data2`, the `xlabel`, `ylabel`, and `title` are string values, and `n` is used to specify the _Top 7_ or _Top 8_ set of data for graphing.
+  * [Scriptverse](https://scriptverse.academy/tutorials/python-matplotlib-bar-chart.html) and [Matplotlib](https://matplotlib.org/3.1.3/gallery/lines_bars_and_markers/barchart.html#sphx-glr-gallery-lines-bars-and-markers-barchart-py) were consulted for creation of this format.
 
 * `single_bar( data, xlabel, ylabel, title, n )`
 This function creates a bar graph for the information stored in list `data`, the `xlabel`, `ylabel`, and `title` are string values, and `n` is used to specify the _Top 7_ or _Top 8_ set of data for graphing.
+  * The sources cited for `double_bar` were adapted for creation of this format.
 
 * `pie_chart( data, title, n )`
 This function creates a pie chart for the information stored in list `data`, `title` is a string value, and `n` is used to specify the _Top 7_ or _Top 8_ set of data for graphing.
+  * [Matplotlib](https://matplotlib.org/3.2.1/gallery/pie_and_polar_charts/pie_demo2.html#sphx-glr-gallery-pie-and-polar-charts-pie-demo2-py) was [consulted](https://matplotlib.org/3.2.1/gallery/subplots_axes_and_figures/subplots_demo.html) for creation of this format.
 
 * `create_graphs()`
 This is a simple function call to output all graphs as .png files in the current working directory.  It produces 16 graphs through the following output:
@@ -58,6 +63,7 @@ This is a simple function call to output all graphs as .png files in the current
 
 * `two_tfidf( gram, lines, n, m, csv)`
 This function is used to specify a specific character to compare against the script.  `gram` should be sent `sub_grams` (list with sublist [character name, every, word, they, say, etc.], `lines` should be sent `list_lines` (the entire script converted to list with sublist [name, line of dialog]), `n` is the index of the character in the _Top 7_ from `sub_grams` (_ie: 0 to 6_), `m` is the max number of words returned (this should be an integer but `None` will disable this), `csv` is a Boolean value that will create a csv file in the current working directory if it is sent as `True`.  The value `df` which is the dataframe output to the csv file is returned to the program for use as desired by the user.
-
+  * [Toward Data Science](https://towardsdatascience.com/natural-language-processing-feature-engineering-using-tf-idf-e8b9d00e7e76) was consulted for creation of this format.
 * `hero_tfidf( gram, lines, m, csv)`
 This function is used to compare ALL _Top 7_ characters to against the script.  `gram` should be sent `sub_grams` (list with sublist [character name, every, word, they, say, etc.], `lines` should be sent `list_lines` (the entire script converted to list with sublist [name, line of dialog]), `n` is the index of the character in the _Top 7_ from `sub_grams` (_ie: 0 to 6_), `m` is the max number of words returned (this should be an integer but `None` will disable this), `csv` is a Boolean value that will create a csv file in the current working directory if it is sent as `True`.  The value `df2` which is the dataframe output to the csv file is returned to the program for use as desired by the user.
+  * [Toward Data Science](https://towardsdatascience.com/natural-language-processing-feature-engineering-using-tf-idf-e8b9d00e7e76) was consulted for creation of this format.
