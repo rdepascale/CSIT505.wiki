@@ -4,6 +4,7 @@
 * [Project Goal](https://github.com/rdepascale/CSIT505/wiki/Project-Goal)
 * [Main Functions](https://github.com/rdepascale/CSIT505/wiki/Main-Functions)
 * [Instructions](https://github.com/rdepascale/CSIT505/wiki/Instructions)
+* [Results](https://github.com/rdepascale/CSIT505/wiki/Results)
 
 ***
 
