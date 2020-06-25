@@ -31,8 +31,8 @@ This function creates a list of frequencies for each word a character speaks thr
 ### `hero_words( words )`
 This function creates a list of frequencies for each character and the positive/negative words to be returned to the user for usage in creating a WordCloud.  `words` should be either `pos_word_tally` or `neg_word_tally`.  The returned `h_words` is what is used to bring the frequencies back to the main program.
 
-### `make_wordcloud( words, name, title, color = None )`
-This function is sent a list with word and count that is changed to a dictionary with {key [name] : value [count]} that is turned into a wordcloud.  `len(list)` is used to determine the maximum word size, `color` is default to `None` to handle someone not sending a color defaulting to `white`.
+### `make_wordcloud( words, name, title, color = None, w = None, h = None, d = None )`
+This function is sent a list with word and count that is changed to a dictionary with {key [name] : value [count]} that is turned into a wordcloud.  `len(list)` is used to determine the maximum word size. `color` is default to `None` to handle someone not sending a color defaulting to `white`. `w` is default to `None` to handle someone not sending a width defaulting to `1600`. `h` is default to `None` to handle someone not sending a height defaulting to `800`. `d` is default to `None` to handle someone not sending a DPI defaulting to `200`.
   * `name` is the character/topic being fed in.
   * `title` is the title of the specific WordCloud
   * The WordCloud is saved in the format `film+"_WordCloud_"+name+"_"+title+".png`
