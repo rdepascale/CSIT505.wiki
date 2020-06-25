@@ -40,7 +40,10 @@ This function is sent a list with word and count that is changed to a dictionary
   * WordCloud creation was sourced from [Rustyonrampage](https://rustyonrampage.github.io/text-mining/2019/07/21/creating-wordcloud-using-python.html), [DataCamp](https://www.datacamp.com/community/tutorials/wordcloud-python), and [Amueller](https://amueller.github.io/word_cloud/).
   * Dictionary generation was consulted from [Stack Overflow](https://stackoverflow.com/a/51895005)
 
-### `def graph_values( name, line, word, pos, neg )`
+### `bulk_clouds()`
+This is a simple function call to create the four WordClouds (Trigrams, Frequent Words, Positive Words, Negative Words) for each of the Top 7 characters saved as a png file.
+
+### `graph_values( name, line, word, pos, neg )`
 This function is sent five empty lists from the main body to be populated with data from the `line_values` and `word_values` produced from the `list_tally` data.  The five inputs are sent back to `graph_name_values`, `graph_line_values`, `graph_word_values`, `graph_pos_values`, and `graph_neg_values` respectively. 
 
 ### `double_bar( legend1, data1, legend2, data2, xlabel, ylabel, title, n )`
