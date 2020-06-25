@@ -37,7 +37,7 @@ Lando |
 <img src="https://raw.githubusercontent.com/rdepascale/CSIT505/master/images/Original%20Trilogy/SW_Original_Trilogy_WordCloud_LANDO_Frequent%20Words.png" width="600"> |
 
 ## Create a sentiment analysis
-### Investigate how often positive and negative words occurred in each episode.
+### How often do positive and negative words occur?
 A graph of the Positive & Negative Word Counts for the Top 7 Characters in the Original Trilogy is shown below.
 
 <img src="https://raw.githubusercontent.com/rdepascale/CSIT505/master/images/Original%20Trilogy/SW_Original_Trilogy_Original_Trilogy%20Positive%20%26%20Negative%20Word%20Counts%20per%20Character%20Top%207.png" width="600">
@@ -71,7 +71,7 @@ Based on the `list_lines` dataset above the quantities for each characters is as
 For positive words (`sorted(line_values, key = operator.itemgetter(3), reverse = True)[:7]`) Han just barely edges out Luke (off by 2: 375 to 373) then we have a sharp drop to third with Threepio (247), Ben & Leia are very close (off by 6: 137 & 131) respectively then Vader & Lando are also fairly close (off by 10: 106 & 96).
 For negative words (`sorted(line_values, key = operator.itemgetter(4), reverse = True)[:7]`) Threepio is first by 26 words (148), Han & Luke are close (off by 5: 122 & 117), then Leia/Vader/Ben are clustered together (off by 1 and off by 4: 58, 57, 53), finally Lando is last (37).
 
-### Use nGrams to provide context for sentiment analysis.
+### Using Trigrams for context.
 Word level trigrams were utilized to analyze all of the spoken text by a particular character.  These results were then put into `list_dict_grams` which is a `list` with sublists `[name, {trigram : frequency}]` this was then culled to create `list_dict_grams_sorted` which follows the same sublist pattern except all trigrams with frequency of 1 were culled from the list.  Through this pattern the data was able to be "smoothed" out to create far less cluttered WordClouds.  For example `len(list_dict_grams[0][1])` tells us that Luke has 4221 unique dictionary keys or trigrams but `len(list_dict_grams_sorted[0][1])` drops this to a more manageable 185.  The general structure of the `make_wordcloud` function uses the size of the incoming list to set the maximum values for the WordCloud by default so one can see why this would be preferred.  A manual call of `n` number of maximum words can further adjust this issue if one deems the produced Trigram Wordcloud to be to cluttered.
 
 Luke | Han
