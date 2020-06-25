@@ -35,6 +35,7 @@ This function creates a list of frequencies for each character and the positive/
 This function is sent a list with word and count that is changed to a dictionary with {key [name] : value [count]} that is turned into a wordcloud.  `len(list)` is used to determine the maximum word size. `color` is default to `None` to handle someone not sending a color defaulting to `white`. `w` is default to `None` to handle someone not sending a width defaulting to `1600`. `h` is default to `None` to handle someone not sending a height defaulting to `800`. `d` is default to `None` to handle someone not sending a DPI defaulting to `200`.
   * `name` is the character/topic being fed in.
   * `title` is the title of the specific WordCloud
+  * Arguments for `width`, `height`, and `DPI` only change generation of picture if Line 234 is commented and Lines 236 - 238 are uncommented.
   * The WordCloud is saved in the format `film+"_WordCloud_"+name+"_"+title+".png`
     * _ex: SW_Original_Trilogy_WordCloud_BEN_Frequent Words.png_
   * WordCloud creation was sourced from [Rustyonrampage](https://rustyonrampage.github.io/text-mining/2019/07/21/creating-wordcloud-using-python.html), [DataCamp](https://www.datacamp.com/community/tutorials/wordcloud-python), and [Amueller](https://amueller.github.io/word_cloud/).
