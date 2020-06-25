@@ -9,7 +9,7 @@
 * [Instructions](https://github.com/rdepascale/CSIT505/wiki/Instructions)
   * Running the program should be rather straight-forward in that as long as one is utilizing one of the four (Episode IV, Episode V, Episode VI, or the Trilogy) dataset text files the correct line needs to be uncommented at the start of the main body and the rest is self-contained.  Instructions for generating different types of bar graphs, pie charts, or WordClouds are included to allow the user to generate objects with more or less information than the default settings if desired. 
 * [Results](https://github.com/rdepascale/CSIT505/wiki/Results)
-  * In the conclusion the selected dataset was for the entire original trilogy to answer the following questions/topics:
+  * In the conclusion the dataset comprising the entire trilogy was selected to address the following:
     * [Who is the most talkative?](https://github.com/rdepascale/CSIT505/wiki/Results#who-is-the-most-talkative)
     * [Who is the most active?](https://github.com/rdepascale/CSIT505/wiki/Results#who-is-the-most-active)
     * [What are the most frequent words each character uses?](https://github.com/rdepascale/CSIT505/wiki/Results#what-are-the-most-frequent-words-each-character-uses)
